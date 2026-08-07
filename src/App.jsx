@@ -1,5 +1,9 @@
 import { Routes, Route } from "react-router-dom";
 
+import Home from "./pages/Home";
+import Register from "./pages/Register";
+import CustomerLogin from "./pages/CustomerLogin";
+
 import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
 import Customers from "./pages/Customers";
@@ -15,8 +19,16 @@ function App() {
   return (
     <Routes>
 
-      <Route path="/" element={<Login />} />
+      {/* Customer Website */}
+      <Route path="/" element={<Home />} />
+      <Route path="/register" element={<Register />} />
+      {/* <Route path="/customer-login" element={<CustomerLogin />} /> */}
 
+      {/* Admin Login */}
+      <Route path="/admin-login" element={<Login />} />
+      <Route path="/customer-login" element={<CustomerLogin />} />
+
+      {/* Admin Panel */}
       <Route
         path="/dashboard"
         element={
